@@ -54,6 +54,8 @@
       line-height: 1.65;
       overflow-x: hidden;
     }
+    /* Slide-in cards start off to the side; do not let them widen the page on phones */
+    main { overflow-x: clip; }
     img { max-width: 100%; display: block; }
     a { color: inherit; text-decoration: none; }
     ul, ol { list-style: none; }
