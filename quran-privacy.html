@@ -6,8 +6,8 @@
   <title>Privacy Policy · The Holy Quran app · Rohma Creates</title>
   <meta name="description" content="Privacy policy for The Holy Quran Android app by Rohma Creates. The app collects no personal data." />
   <meta name="robots" content="index, follow" />
-  <link rel="icon" type="image/png" href="images/brand/favicon.png" />
-  <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="images/brand/favicon.png?v=2" />
+  <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png?v=2" />
   <meta name="theme-color" content="#2a0f6b" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,13 +21,18 @@
     h1, h2 { font-family: "Plus Jakarta Sans", sans-serif; line-height: 1.2; }
     .container { width: min(780px, 90%); margin-inline: auto; }
 
-    /* Violet top with a piece of the logo's star */
+    /* Violet top with the faint star pattern */
     .top { position: relative; overflow: hidden; color: #fff; background: linear-gradient(160deg, #43189a 0%, #2d1070 48%, #1b0a45 100%); }
-    .top svg { position: absolute; width: 520px; height: 520px; right: -260px; top: 50%; margin-top: -260px; transform: scaleX(-1); }
+    .top::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: url("images/brand/pattern.svg") center / 150px 264px;
+      -webkit-mask-image: linear-gradient(90deg, transparent 45%, #000);
+      mask-image: linear-gradient(90deg, transparent 45%, #000);
+    }
     .top .container { position: relative; }
     .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 76px; }
     .brand img { display: block; height: 58px; width: auto; margin-left: -8px; }
-    .back { color: #fff; font-size: 15px; text-decoration: none; }
+    .back { white-space: nowrap; color: #fff; font-size: 15px; text-decoration: none; }
     .back:hover { text-decoration: underline; text-underline-offset: 4px; }
     header.hero { padding: 56px 0 72px; }
     .kicker { display: block; font-weight: 600; color: #fdba74; margin-bottom: 10px; }
@@ -49,27 +54,11 @@
     .email { color: var(--grape); font-weight: 600; }
     .foot { background: var(--night); }
     .foot .container { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding: 28px 0; color: var(--on-dark-2); font-size: 14.5px; }
-    @media (max-width: 1040px) { .top svg { width: 300px; height: 300px; right: -190px; top: auto; bottom: -130px; } }
+    @media (max-width: 480px) { .brand img { height: 48px; } }
   </style>
 </head>
 <body>
   <div class="top">
-  <svg viewBox="0 0 512 512" aria-hidden="true">
-    <path fill="#EA580C" stroke="#EA580C" stroke-width=".8" d="M405.91 106.09L405.91 193.91L374.00 207.12L339.44 172.56Z"/>
-    <path fill="#F97316" stroke="#F97316" stroke-width=".8" d="M405.91 106.09L318.09 106.09L304.88 138.00L339.44 172.56Z"/>
-    <path fill="#F97316" stroke="#F97316" stroke-width=".8" d="M256.00 44.00L318.09 106.09L304.88 138.00L256.00 138.00Z"/>
-    <path fill="#FDBA74" stroke="#FDBA74" stroke-width=".8" d="M256.00 44.00L193.91 106.09L207.12 138.00L256.00 138.00Z"/>
-    <path fill="#4F46E5" stroke="#4F46E5" stroke-width=".8" d="M106.09 106.09L193.91 106.09L207.12 138.00L172.56 172.56Z"/>
-    <path fill="#818CF8" stroke="#818CF8" stroke-width=".8" d="M106.09 106.09L106.09 193.91L138.00 207.12L172.56 172.56Z"/>
-    <path fill="#6D28D9" stroke="#6D28D9" stroke-width=".8" d="M44.00 256.00L106.09 193.91L138.00 207.12L138.00 256.00Z"/>
-    <path fill="#8B5CF6" stroke="#8B5CF6" stroke-width=".8" d="M44.00 256.00L106.09 318.09L138.00 304.88L138.00 256.00Z"/>
-    <path fill="#7E22CE" stroke="#7E22CE" stroke-width=".8" d="M106.09 405.91L106.09 318.09L138.00 304.88L172.56 339.44Z"/>
-    <path fill="#A855F7" stroke="#A855F7" stroke-width=".8" d="M106.09 405.91L193.91 405.91L207.12 374.00L172.56 339.44Z"/>
-    <path fill="#A21CAF" stroke="#A21CAF" stroke-width=".8" d="M256.00 468.00L193.91 405.91L207.12 374.00L256.00 374.00Z"/>
-    <path fill="#D946EF" stroke="#D946EF" stroke-width=".8" d="M256.00 468.00L318.09 405.91L304.88 374.00L256.00 374.00Z"/>
-    <path fill="#BE185D" stroke="#BE185D" stroke-width=".8" d="M405.91 405.91L318.09 405.91L304.88 374.00L339.44 339.44Z"/>
-    <path fill="#EC4899" stroke="#EC4899" stroke-width=".8" d="M405.91 405.91L405.91 318.09L374.00 304.88L339.44 339.44Z"/>
-  </svg>
   <nav class="nav">
     <div class="container nav-inner">
       <a href="/" class="brand" aria-label="Rohma Creates, home"><img src="images/brand/logo-wide.svg" alt="Rohma Creates" width="213" height="58" /></a>
